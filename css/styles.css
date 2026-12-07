@@ -298,7 +298,10 @@ h3 {
   line-height: 1.3;
   color: var(--ink-primary);
 }
-
+#image-upload:focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 4px;
+}
 p {
   margin: 0 0 1rem;
 }
